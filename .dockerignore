@@ -1,0 +1,40 @@
+# ============================================================
+# ff-signal-sf1 — Docker Ignore
+# ============================================================
+
+node_modules/
+target/
+.git/
+.gitignore
+.gitattributes
+
+.env
+.env.*
+*.log
+logs/
+
+dist/
+build/
+coverage/
+.nyc_output/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+.DS_Store
+Thumbs.db
+
+docker-compose*.yml
+docker-compose.override.yml
+Dockerfile
+.dockerignore
+
+README*
+LICENSE*
+CHANGELOG*
+
+tmp/
+temp/
+dump.rdb
